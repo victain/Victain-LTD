@@ -25,35 +25,50 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Victain's Calculator &nbsp;·&nbsp; Victain Ltd &nbsp;·&nbsp; Last updated: March 2026</p>
+  <p class="meta">Victain's Calculator &nbsp;·&nbsp; Victain LTD &nbsp;·&nbsp; Last updated: 15 December 2026</p>
 
-  <p>Victain Ltd built Victain's Calculator as a free app. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use the app.</p>
+  <p>Victain LTD ("we", "us") publishes Victain's Calculator as a free app. We are the data controller for the purposes of UK data protection law. This page explains what the app does with your information.</p>
 
-  <h2>Data Collection</h2>
-  <p>Victain's Calculator does <strong style="color:#F2F4F6">not</strong> collect, transmit, or share any personal data. No information is sent to external servers at any time.</p>
+  <h2>The Short Version</h2>
+  <p>The app has no account, no adverts and no analytics. We do not collect your data. The only thing the app sends over the internet is a request for currency exchange rates, which carries no personal data.</p>
 
   <h2>Local Storage</h2>
-  <p>The following data is stored locally on your device only:</p>
+  <p>The following data is stored on your device:</p>
   <ul>
     <li>Calculation history (last 100 calculations)</li>
     <li>Your saved tax rate preference</li>
   </ul>
-  <p>This data never leaves your device and is not accessible by Victain Ltd or any third party.</p>
+  <p>We do not receive this data and cannot see it.</p>
 
-  <h2>Internet Access</h2>
-  <p>The app requests internet access solely to fetch live currency exchange rates for the unit converter. No personal data is included in these requests.</p>
+  <h2>Internet Access and Exchange Rates</h2>
+  <p>The currency converter fetches live exchange rates from <strong style="color:#F2F4F6">exchangerate-api.com</strong>, a third-party service. The request carries no personal data and nothing you have typed into the app. Like any web request, it does reveal your device's IP address to that service. See <a href="https://www.exchangerate-api.com/terms">exchangerate-api.com's terms</a>.</p>
+
+  <h2>App Updates</h2>
+  <p>The app uses Google Play's in-app update feature to tell you when a new version is available. Google Play handles this on your device.</p>
 
   <h2>Third-Party Services</h2>
-  <p>Victain's Calculator does not use any third-party analytics, advertising, or tracking services.</p>
+  <p>Apart from exchangerate-api.com and Google Play (for updates), the app does not use any third-party analytics, advertising or tracking services.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>INTERNET</code>: to fetch exchange rates and check for updates.</li>
+  </ul>
+  <p>The app does not ask for access to your contacts, location, camera, microphone, photos or files.</p>
+
+  <h2>Data Retention and Deletion</h2>
+  <p>Your history and settings stay on your device until you delete them. You can clear the app's storage in Android settings or uninstall the app to remove them. We hold nothing else to delete.</p>
+
+  <h2>Your Rights</h2>
+  <p>Under UK data protection law you have rights over your personal data, including access, correction and deletion. Because we do not hold your data, most requests can be handled on your device as described above. For anything else, contact us. You can also complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
   <h2>Children</h2>
-  <p>This app does not knowingly collect any data from children under the age of 13.</p>
+  <p>This app is not directed at children under 13, and we do not knowingly collect data from children.</p>
 
   <h2>Changes to This Policy</h2>
-  <p>We may update this privacy policy from time to time. Any changes will be posted on this page with an updated date.</p>
+  <p>If this policy changes, the updated version will be published at this URL with a new date.</p>
 
   <h2>Contact</h2>
-  <p>If you have any questions about this privacy policy, please contact us at <a href="mailto:victain@mail.com">victain@mail.com</a>.</p>
+  <p>If you have any questions about this privacy policy, please contact Victain LTD at <a href="mailto:info@victain.org">info@victain.org</a>.</p>
 
 </body>
 </html>

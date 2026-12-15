@@ -24,31 +24,43 @@
 <body>
     <h1>Privacy Policy</h1>
     <p><strong>ADB Tile</strong><br>
-    Last updated: May 2025</p>
+    Last updated: 15 December 2026</p>
 
-    <p>This privacy policy describes how ADB Tile ("the App") handles your information.</p>
+    <p>This privacy policy describes how ADB Tile ("the App") handles your information. The App is published by Victain LTD ("we", "us"), the data controller for the purposes of UK data protection law.</p>
 
     <h2>Information We Collect</h2>
-    <p>The App does not collect, store, transmit, or share any personal data. All information the App reads stays entirely on your device.</p>
+    <p>We do not collect or receive any personal data from the App. We run no server for it. The information the App reads about your network stays on your phone.</p>
 
     <h2>Local Device Access</h2>
-    <p>To function, ADB Tile reads the following from your device only:</p>
+    <p>To work, ADB Tile reads the following from your device only:</p>
     <ul>
-        <li><strong>Wireless debugging state</strong> – whether Android wireless debugging is currently enabled, read from system settings.</li>
-        <li><strong>Local IP address</strong> – your device's current Wi-Fi IP address, used to display the ADB connect string.</li>
-        <li><strong>ADB port</strong> – the port Android assigns for wireless debugging, detected via system settings or local mDNS.</li>
+        <li><strong>Wireless debugging state</strong> – whether Android wireless debugging is currently on, read from system settings.</li>
+        <li><strong>Local IP address</strong> – the address of the Wi-Fi or ethernet network your phone has joined, used to build the ADB connect string.</li>
+        <li><strong>ADB port</strong> – the port Android assigns for wireless debugging, found through system settings or local network (mDNS) discovery.</li>
     </ul>
-    <p>None of this information is sent off your device.</p>
+    <p>None of this information is sent to us. The App does not send it to anyone else.</p>
 
     <h2>Permissions</h2>
     <ul>
+        <li><code>ACCESS_LOCAL_NETWORK</code> – on Android 17 and later, lets the App find the wireless debugging port on your local network.</li>
+        <li><code>ACCESS_NETWORK_STATE</code> – find the network your phone has joined, to get its IP address.</li>
         <li><code>ACCESS_WIFI_STATE</code> – read your local Wi-Fi IP address.</li>
-        <li><code>INTERNET</code> – required for mDNS service discovery on the local network to detect the ADB port. No data is sent to the internet.</li>
-        <li><code>POST_NOTIFICATIONS</code> – show a brief confirmation when the connect string is copied to the clipboard.</li>
+        <li><code>CHANGE_WIFI_MULTICAST_STATE</code> – allow local network (mDNS) discovery of the debugging port.</li>
+        <li><code>INTERNET</code> – needed for local network discovery, and for Google Play purchases and update checks. The App does not send the information described above to the internet.</li>
+        <li><code>POST_NOTIFICATIONS</code> – show a notification with the connect string and a brief confirmation when it is copied.</li>
+        <li><code>WRITE_SECURE_SETTINGS</code> – only works if you grant it yourself with an adb command. It lets the App switch wireless debugging and some developer settings directly.</li>
+        <li><code>com.android.vending.BILLING</code> – let Google Play handle purchases.</li>
     </ul>
 
-    <h2>Third-Party Services</h2>
-    <p>The App does not use any third-party SDKs, analytics, advertising, or crash-reporting services.</p>
+    <h2>Third-Party Services and Libraries</h2>
+    <ul>
+        <li><strong>Google Play Billing</strong> – Google Play handles purchases (the optional "Buy me a coffee" tip). The App only learns whether a purchase was made. It never sees your payment details.</li>
+        <li><strong>Google Play in-app updates</strong> – the App asks Google Play whether a newer version is available.</li>
+    </ul>
+    <p>The App uses no analytics, advertising, or crash-reporting services.</p>
+
+    <h2>Data Retention and Your Rights</h2>
+    <p>We hold no personal data about you. There is nothing for us to delete. Under UK data protection law you have rights over your personal data, including access, correction and deletion. If you have a question or request, contact us. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
     <h2>Children's Privacy</h2>
     <p>ADB Tile is a developer tool intended for adults. It does not knowingly collect any data from children under 13.</p>
@@ -59,6 +71,6 @@
     <h2>Contact</h2>
     <p>If you have any questions about this privacy policy, please contact us at <a href="mailto:info@victain.org">info@victain.org</a> or visit <a href="https://www.victain.org">victain.org</a>.</p>
 
-    <p><em>&copy; 2025 Victain LTD. All rights reserved.</em></p>
+    <p><em>&copy; 2026 Victain LTD. All rights reserved.</em></p>
 </body>
 </html>

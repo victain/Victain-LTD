@@ -10,47 +10,83 @@
     h2 { font-size: 18px; margin-top: 32px; }
     p, li { font-size: 15px; }
     a { color: #c4622d; }
+    code { font-size: 13px; }
     .updated { color: #7a8c6e; font-size: 13px; margin-top: 0; }
   </style>
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <p class="updated">Victain's Meal Planner &mdash; Last updated: April 2026</p>
+  <p class="updated">Victain's Meal Planner &mdash; Last updated: 15 December 2026</p>
 
   <h2>Overview</h2>
-  <p>Victain's Meal Planner is developed by Victain LTD. This policy explains how your data is handled when you use the app.</p>
+  <p>Victain's Meal Planner ("the app") is published by Victain LTD ("we", "us"). Victain LTD is the data controller for the purposes of UK data protection law. This policy explains what the app does with your information.</p>
 
-  <h2>Data Storage</h2>
-  <p>All data you enter — including meals, pantry items, shopping lists, meal plans, cook history, and personal notes — is stored locally on your device only. We do not collect, transmit, or store any of this data on external servers.</p>
+  <h2>The Short Version</h2>
+  <ul>
+    <li>Your meals, pantry, shopping lists, plans and notes are stored on your phone. There is no account, and we do not run a server that holds them.</li>
+    <li>If you use the optional AI recipe import (Premium), the recipe text you paste is sent off your phone to be processed. See below.</li>
+    <li>The free version shows adverts from Google AdMob. UK and EU users are asked for consent first.</li>
+  </ul>
+
+  <h2>Data Stored on Your Device</h2>
+  <p>Your meals, pantry items, shopping lists, meal plans, cook history, favourites and personal notes are saved in the app's storage on your phone. We do not receive them. The only times any of it leaves your phone are the ones described on this page: sharing and backups that you start, and the AI recipe import.</p>
+
+  <h2>AI Recipe Import (Premium, optional)</h2>
+  <p>Premium includes an option to import a recipe by pasting its text. When you tap the import button, the text you pasted is sent over the internet to a service run by Victain LTD on Cloudflare (<code>meal-planner-proxy.victain.workers.dev</code>). That service passes it on to Anthropic's Claude API, which turns it into a recipe (name, ingredients, steps) and sends the result back to your phone.</p>
+  <ul>
+    <li>Nothing is sent unless you paste a recipe and tap import.</li>
+    <li>Only the text you pasted is sent, along with a fixed instruction. Your other app data is not sent.</li>
+    <li>Our service does not write the text to a database or log it. It only forwards it to Anthropic and returns the answer.</li>
+    <li>Anthropic processes the text to return the result. Under Anthropic's commercial API terms, it does not use it to train its models. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</li>
+    <li>Like any web request, the request reveals your IP address to Cloudflare. Our service uses it only for a short-term limit on how many imports can be made per minute.</li>
+    <li>Please do not paste anything into the import box that you do not want processed in this way.</li>
+  </ul>
 
   <h2>Advertising</h2>
-  <p>Free users may see ads served by Google AdMob. Google may collect device identifiers and usage data for ad personalisation in accordance with their own privacy policy. Premium users see no ads.</p>
+  <p>Free users see adverts served by <strong>Google AdMob</strong>. Premium users see no adverts.</p>
+  <p>If you are in the UK or EU, Google's consent form asks for your choice before adverts load. If you decline, adverts are not requested. When the form applies to you, an <em>Ad privacy options</em> button appears at the bottom of the <em>About</em> screen, and you can change your choice there at any time.</p>
+  <p>AdMob may use your device's advertising ID, IP address, and device and app information to show and measure adverts and to prevent fraud. You can reset or delete your advertising ID in your phone's Google settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>.</p>
 
   <h2>Purchases</h2>
-  <p>The one-time Premium upgrade is handled entirely by Google Play Billing. We do not receive or store your payment information.</p>
+  <p>The one-time Premium upgrade is handled by <strong>Google Play Billing</strong>. We do not receive or store your payment details. The app only checks with Google Play whether you own Premium.</p>
+
+  <h2>App Updates</h2>
+  <p>The app uses Google Play's in-app update feature to tell you when a new version is available. Google Play handles this on your device.</p>
 
   <h2>Camera &amp; Photo Library</h2>
-  <p>Premium users can attach photos to meals. The app will request permission to access your camera and photo library only when you choose to add a photo. Photos are stored locally on your device and are never uploaded to our servers or any third party.</p>
-
-  <h2>Local Storage</h2>
-  <p>The app uses your device's local storage (AsyncStorage) to save your data between sessions. This data never leaves your device unless you choose to export a backup yourself.</p>
+  <p>Premium users can attach photos to meals. The app asks for permission to use your camera or photo library only when you choose to add a photo. Photos are stored on your phone and are not uploaded by the app.</p>
 
   <h2>Notifications</h2>
-  <p>The app uses local notifications to alert you when your cooking timer has finished. These notifications are generated entirely on your device and no data is sent to external servers. You can disable notifications at any time in your device settings.</p>
+  <p>The app uses local notifications to tell you when your cooking timer has finished. They are created on your phone. You can turn them off in your phone's settings.</p>
 
-  <h2>Sharing</h2>
-  <p>The app allows you to share shopping lists, meal plans, and recipes using your device's built-in share functionality. Sharing is entirely optional and initiated by you. We do not have access to what you share or who you share it with.</p>
+  <h2>Sharing, Backup and Restore</h2>
+  <p>You can share shopping lists, meal plans and recipes with your phone's share menu. <em>Export Data</em> in the About screen creates a backup file and opens the share menu. The file goes only where you choose to send it. <em>Import Data</em> opens a file you choose and replaces your current data with it. We do not see what you share or where you send it.</p>
 
-  <h2>Data Backup</h2>
-  <p>The optional backup feature exports your data as a file saved to your device. This file is never sent to us or any third party.</p>
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: adverts, purchases, update checks and the AI recipe import.</li>
+    <li><code>CAMERA</code> and <code>READ_EXTERNAL_STORAGE</code> (Android 12L and older): adding photos to meals (Premium).</li>
+    <li><code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code> and <code>RECEIVE_BOOT_COMPLETED</code>: cooking timer notifications.</li>
+    <li><code>com.android.vending.BILLING</code>: the Premium purchase through Google Play.</li>
+    <li><code>AD_ID</code> and <code>ACCESS_ADSERVICES_*</code>: used by Google AdMob for the advertising ID and Android's ad services (free version).</li>
+    <li><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>, <code>com.google.android.c2dm.permission.RECEIVE</code> and <code>BIND_GET_INSTALL_REFERRER_SERVICE</code>: added by Google and notification libraries for background tasks and install attribution.</li>
+    <li><code>READ_APP_BADGE</code> and various launcher badge permissions (for example Samsung, Huawei, HTC, Sony and OPPO): added by a notification library to show a badge count on some launchers.</li>
+  </ul>
+  <p>The app does not ask for your location, contacts or microphone.</p>
+
+  <h2>Data Retention and Deletion</h2>
+  <p>Your data stays on your phone until you delete it. Uninstalling the app, or clearing its storage in Android settings, removes it. If you have contacted us, or want us to delete anything else we may hold, email us at the address below.</p>
+
+  <h2>Your Rights</h2>
+  <p>Under UK data protection law you have rights over your personal data, including access, correction and deletion. Because we hold almost nothing about you, most requests can be handled on your phone as described above. For anything else, contact us. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
   <h2>Children</h2>
-  <p>This app is not directed at children under 13.</p>
+  <p>This app is not directed at children under 13, and we do not knowingly collect data from children.</p>
 
   <h2>Changes</h2>
-  <p>We may update this policy from time to time. Changes will be posted on this page with an updated date.</p>
+  <p>If this policy changes, the updated version will be published at this URL with a new date.</p>
 
   <h2>Contact</h2>
-  <p>For any privacy questions contact: <a href="mailto:victain@mail.com">victain@mail.com</a></p>
+  <p>For any privacy questions contact Victain LTD: <a href="mailto:info@victain.org">info@victain.org</a></p>
 </body>
 </html>
