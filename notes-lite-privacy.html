@@ -99,10 +99,9 @@
     <p>With your permission, the App sends notifications for reminders you set. They are scheduled on your phone and no server is involved.</p>
     <ul>
       <li><code>POST_NOTIFICATIONS</code>: to show the reminder.</li>
-      <li><code>SCHEDULE_EXACT_ALARM</code> and <code>USE_EXACT_ALARM</code>: so a reminder goes off at the exact time you chose, not a few minutes later.</li>
+      <li><code>SCHEDULE_EXACT_ALARM</code>: so a reminder goes off at the exact time you chose. On Android 14 and later this is off until you allow it (the App offers an "Allow on time" button); without it, reminders still arrive but may be a few minutes late.</li>
       <li><code>RECEIVE_BOOT_COMPLETED</code>: so your reminders are set up again after your phone restarts or the App is updated. The App's restart receiver does this and nothing else.</li>
       <li><code>VIBRATE</code>: to vibrate when a reminder goes off.</li>
-      <li><code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>: declared so that reminders can be delivered on time on phones that limit background apps. It gives the App no access to your data.</li>
     </ul>
 
     <h2>6. Advertising (Google AdMob)</h2>
@@ -118,7 +117,7 @@
       <li><code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code>: for adverts and update checks. Your notes are never sent over the internet by the App.</li>
       <li><code>CAMERA</code> and <code>RECORD_AUDIO</code>: photos and voice memos (section 3).</li>
       <li><code>USE_BIOMETRIC</code> and <code>USE_FINGERPRINT</code>: the optional note lock (section 4).</li>
-      <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>, <code>VIBRATE</code> and <code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>: reminders (section 5).</li>
+      <li><code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code> and <code>VIBRATE</code>: reminders (section 5).</li>
       <li><code>com.google.android.gms.permission.AD_ID</code>, <code>ACCESS_ADSERVICES_AD_ID</code>, <code>ACCESS_ADSERVICES_ATTRIBUTION</code> and <code>ACCESS_ADSERVICES_TOPICS</code>: added by Google AdMob to use the advertising ID and Android's Privacy Sandbox ad services for adverts.</li>
       <li><code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code>: added by Google libraries for short background tasks, such as advert reports.</li>
     </ul>
