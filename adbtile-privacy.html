@@ -23,13 +23,13 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p><strong>ADB Tile</strong><br>
-    Last updated: 15 December 2026</p>
+    <p><strong>ADB Tile</strong> (including the optional ADB Tile Pro purchase)<br>
+    Last updated: 18 December 2026</p>
 
     <p>This privacy policy describes how ADB Tile ("the App") handles your information. The App is published by Victain LTD ("we", "us"), the data controller for the purposes of UK data protection law.</p>
 
     <h2>Information We Collect</h2>
-    <p>We do not collect or receive any personal data from the App. We run no server for it. The information the App reads about your network stays on your phone.</p>
+    <p>We do not collect or receive any personal data through the App. We run no server for it. The information the App reads about your network, and anything the optional Pro tools read, stays on your phone.</p>
 
     <h2>Local Device Access</h2>
     <p>To work, ADB Tile reads the following from your device only:</p>
@@ -47,20 +47,31 @@
         <li><code>ACCESS_WIFI_STATE</code> – read your local Wi-Fi IP address.</li>
         <li><code>CHANGE_WIFI_MULTICAST_STATE</code> – allow local network (mDNS) discovery of the debugging port.</li>
         <li><code>INTERNET</code> – needed for local network discovery, and for Google Play purchases and update checks. The App does not send the information described above to the internet.</li>
-        <li><code>POST_NOTIFICATIONS</code> – show a notification with the connect string and a brief confirmation when it is copied.</li>
+        <li><code>POST_NOTIFICATIONS</code> – show a notification with the connect string and a brief confirmation when it is copied, and the notifications of the optional Pro tools.</li>
         <li><code>WRITE_SECURE_SETTINGS</code> – only works if you grant it yourself with an adb command. It lets the App switch wireless debugging and some developer settings directly.</li>
+        <li><code>FOREGROUND_SERVICE</code> and <code>FOREGROUND_SERVICE_SPECIAL_USE</code> – run the optional crash catcher (a Pro tool). It is off by default.</li>
         <li><code>com.android.vending.BILLING</code> – let Google Play handle purchases.</li>
     </ul>
 
     <h2>Third-Party Services and Libraries</h2>
     <ul>
-        <li><strong>Google Play Billing</strong> – Google Play handles purchases (the optional "Buy me a coffee" tip). The App only learns whether a purchase was made. It never sees your payment details.</li>
+        <li><strong>Google Play Billing</strong> – Google Play handles purchases (the optional "Buy me a coffee" tip and ADB Tile Pro). Google Play processes payments. The App receives the product ID, purchase status and a purchase token, which it uses to unlock Pro and confirm the purchase. It never receives your card or payment details.</li>
         <li><strong>Google Play in-app updates</strong> – the App asks Google Play whether a newer version is available.</li>
+        <li><strong>Shizuku</strong> – a library that talks only to the separate Shizuku app on your phone, and only if you install it. It is used by some ADB Tile Pro tools.</li>
     </ul>
     <p>The App uses no analytics, advertising, or crash-reporting services.</p>
 
+    <h2>ADB Tile Pro (optional purchase)</h2>
+    <p>ADB Tile Pro is an optional one-time purchase that adds developer tools. These tools read the following on your device:</p>
+    <ul>
+        <li><strong>Launchable apps</strong> – the list of apps that have a launcher icon, to show the dev apps grid and app pickers. Android's package visibility rules are used. The App does not request the full app list permission.</li>
+        <li><strong>App details</strong> – the version, permissions and signing certificate fingerprint of an app you pick.</li>
+        <li><strong>System and crash logs, and screen information</strong> – only if you install Shizuku, and only when you use the log viewer, the crash catcher, or the screen and activity information tool.</li>
+    </ul>
+    <p>All of this stays on your device. Text is copied or shared only when you tap Copy or Share.</p>
+
     <h2>Data Retention and Your Rights</h2>
-    <p>We hold no personal data about you. There is nothing for us to delete. Under UK data protection law you have rights over your personal data, including access, correction and deletion. If you have a question or request, contact us. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+    <p>We collect no personal data through the App. If you email us, we keep your message only as long as needed to deal with it. Under UK data protection law you have rights over your personal data, including access and correction, and in some cases deletion. If you have a question or request, contact us. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
     <h2>Children's Privacy</h2>
     <p>ADB Tile is a developer tool intended for adults. It does not knowingly collect any data from children under 13.</p>
