@@ -45,10 +45,10 @@
   <div class="card">
 
     <h1>Privacy Policy</h1>
-    <p class="meta">Anywhen (Android app) &nbsp;·&nbsp; Victain LTD &nbsp;·&nbsp; Last updated: 15 December 2026</p>
+    <p class="meta">Anywhen (Android app) &nbsp;·&nbsp; Victain LTD &nbsp;·&nbsp; Last updated: 22 December 2026</p>
 
     <div class="badge">✅ No account or sign-up required</div>
-    <div class="badge">✅ Your zones, contacts and groups stay on your phone</div>
+    <div class="badge">✅ We never receive your zones, contacts or groups</div>
 
     <h2>Overview</h2>
     <p>
@@ -58,11 +58,11 @@
     </p>
     <p>
       Anywhen helps you arrange meetings across timezones. It has no account and no server of ours.
-      The timezones, labels, contacts and groups you set up are stored on your phone and we never receive them.
+      The timezones, labels, contacts and groups you set up are stored on your phone, and we never receive them.
     </p>
 
     <h2>Data stored on your device</h2>
-    <p>The following data is saved on your phone only:</p>
+    <p>The following data is saved on your phone:</p>
     <ul>
       <li>Zone cards you've added (timezone and the names you type for them)</li>
       <li>Saved contacts (a name and a timezone that you type in) and groups</li>
@@ -71,6 +71,10 @@
       <li>The pinned timezone and its label, used by the optional home-screen widget</li>
     </ul>
     <p>The app does not read your phone's contacts. "Contacts" are names you type in yourself.</p>
+    <p style="margin-top:10px;">
+      If Android backup is turned on for your phone, this data may be included in your backup to your Google
+      account. That backup is run by Google and you control it in your phone's settings. We cannot access it.
+    </p>
 
     <h2>Advertising (Google AdMob)</h2>
     <p>
@@ -85,7 +89,11 @@
       <strong>Settings → Google → Ads → Delete advertising ID</strong> (Android 12 and later)<br />
       or <strong>Settings → Google → Ads → Opt out of Ads Personalisation</strong> (older Android).
     </p>
-    <!-- TODO before release: add UMP consent form to the app, then add the consent sentence here (see blockcheck-privacy.html) -->
+    <p style="margin-top:10px;">
+      Where the law requires it, such as in the UK and the European Economic Area, the app asks for your consent
+      choice before showing adverts, using Google's consent form. You can change that choice later from
+      <strong>Menu → About → Ad privacy choices</strong>.
+    </p>
     <p style="margin-top:10px;">
       For more information see
       <a href="https://policies.google.com/technologies/partner-sites" target="_blank">how Google uses information from apps that use its services</a>
@@ -97,12 +105,6 @@
       Anywhen offers an optional "Buy me a coffee" tip (<code>anywhen_tip</code>). It is a one-off payment
       that can be repeated. It is processed by <strong>Google Play Billing</strong>. We never receive or store
       your payment details.
-    </p>
-
-    <h2>Fonts</h2>
-    <p>
-      The app uses the Roboto Mono font. The font file is downloaded from Google's servers when the app
-      needs it. Google's servers see your IP address when this happens.
     </p>
 
     <h2>App updates</h2>
@@ -127,7 +129,7 @@
 
     <h2>Permissions</h2>
     <ul>
-      <li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong>: for adverts, font downloads, purchases and update checks.</li>
+      <li><strong>INTERNET</strong> and <strong>ACCESS_NETWORK_STATE</strong>: for adverts, purchases and update checks.</li>
       <li><strong>com.android.vending.BILLING</strong>: the optional tip, through Google Play.</li>
       <li><strong>com.google.android.gms.permission.AD_ID</strong>, <strong>ACCESS_ADSERVICES_AD_ID</strong>, <strong>ACCESS_ADSERVICES_ATTRIBUTION</strong> and <strong>ACCESS_ADSERVICES_TOPICS</strong>: added by Google AdMob to use the advertising ID and Android's Privacy Sandbox ad services for adverts.</li>
       <li><strong>WAKE_LOCK</strong> and <strong>FOREGROUND_SERVICE</strong>: added by Google libraries for short background tasks, such as advert reports.</li>
@@ -143,8 +145,9 @@
     <h2>Data retention and deletion</h2>
     <p>
       Your data stays on your phone until you delete it. You can remove individual zone names, saved contacts,
-      groups and suggested times inside the app. Uninstalling the app removes all data from your phone. We hold
-      nothing about you, so there is nothing for us to delete.
+      groups and suggested times inside the app. Uninstalling the app removes all data from your phone. Any copy in your
+      Android backup is managed in your Google account. We hold nothing about you, so there is nothing for us
+      to delete.
     </p>
 
     <h2>Your rights</h2>
