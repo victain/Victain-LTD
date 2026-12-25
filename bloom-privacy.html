@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Bloom</title>
+    <title>Privacy Policy - Wildflowers</title>
     <style>
         body {
             font-family: Arial, sans-serif;
@@ -23,111 +23,66 @@
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p><strong>Bloom: UK Wildflower Spotter</strong><br>
-    Last updated: 15 December 2026</p>
+    <p><strong>Wildflowers</strong><br>
+    Last updated: 25 December 2026</p>
 
-    <p>This privacy policy explains how Bloom ("the App") handles your information. The App is published by Victain LTD ("we", "us"), which is the data controller for the purposes of UK data protection law. The App is available on Android and on the web.</p>
+    <p>This privacy policy explains how Wildflowers ("the App", listed on Google Play as "UK Wildflower Spotter &amp; Diary") handles your information. The App is published by Victain LTD ("we", "us"), which is the data controller for the purposes of UK data protection law.</p>
 
     <h2>The Short Version</h2>
     <ul>
-        <li>You sign in with an <strong>email address and password</strong>. Your account and your sightings are stored on <strong>our own server</strong>, not only on your phone.</li>
-        <li>When you log a sighting, we store the flower, the date, your notes and, if you add them, your <strong>photo</strong> and your <strong>location</strong>.</li>
-        <li>Your sightings are private to your account. We do not show them to other users.</li>
-        <li>If you use the AI identification feature, your photo is sent to our server and on to <strong>Anthropic</strong>, which runs the AI.</li>
-        <li>The map loads tiles from <strong>OpenStreetMap</strong>, which sees your IP address and the area you are looking at.</li>
-        <li>There are no adverts, no purchases and no analytics in the App.</li>
+        <li>Browsing needs no account.</li>
+        <li>If you sign in and save a sighting, it is stored on our server, with your photo and location only if you add them.</li>
+        <li>No adverts, purchases or analytics.</li>
     </ul>
 
-    <h2>Information We Collect and Why</h2>
-    <h3>Your account</h3>
-    <p>To sign in you give us your <strong>email address</strong> and a <strong>password</strong>. We use these to identify you and to keep your sightings separate from everyone else's. We use Supabase, an open-source back-end that we run ourselves, to handle sign-in. Passwords are handled by that system and are not stored by us in plain text.</p>
+    <h2>Browsing Without an Account</h2>
+    <p>You can browse flowers, the calendar and the map without signing in.</p>
 
-    <h3>Your sightings</h3>
-    <p>When you log a sighting, we store:</p>
-    <ul>
-        <li>which flower you saw and the date and time you logged it;</li>
-        <li>any notes you type;</li>
-        <li>a place name and the latitude and longitude of your device, if you choose to add your location (see below);</li>
-        <li>your photo, if you add one; and</li>
-        <li>whether the AI identification was used to confirm the flower, and its confidence score.</li>
-    </ul>
-    <p>We use this to show you your collection and your sighting history.</p>
+    <h2>Accounts and Sightings</h2>
+    <p>Signing in needs an email address and password. New accounts are not open; accounts are added by us. If you sign in and save a sighting we store the flower, the date and time, your notes, and, if you add them, a photo, your coordinates and a place name. Your sighting history is shown only to your account.</p>
 
-    <h3>Photos</h3>
-    <p>You can take a photo with your camera or choose one from your gallery. The App only receives the photo you pick. It does not browse your gallery. If you save the photo with a sighting, it is uploaded to our server. If you only use it for AI identification, see "AI Flower Identification" below.</p>
-    <p>A photo file can contain hidden details, such as when and where it was taken, depending on your phone. The App does not read or separately store these details, but they may be part of the file you upload. You can turn off location tagging in your camera settings if you do not want this.</p>
-    <p>Photos are kept in a storage area on our server. Each photo has a web address. Anyone who has the exact address can open the photo, so please do not upload photos that show anything private.</p>
-
-    <h3>Where your data is stored</h3>
-    <p>Your account details, sightings and photos are stored on our own self-hosted Supabase server at <code>supabase.victain.org</code>. They are not passed to any advertiser or data broker. Access to your sightings is limited by database rules, so that each signed-in user can read, add and delete only their own sightings.</p>
+    <h2>Photos</h2>
+    <p>You can take a photo or choose one from your gallery. Before uploading, the App re-encodes it to remove hidden details such as where it was taken. Uploaded photos have a web address, and anyone who has the exact address can open the photo, so do not upload anything private. Copies of pictures loaded from our server may be cached on your phone.</p>
 
     <h2>Your Location</h2>
-    <p>The App asks for permission to use your device's location. We only ask when you use a feature that needs it, for example when you tap to add your location to a sighting, or tap the button on the map to centre it on where you are. You can refuse. The App still works, but those features do not.</p>
-    <ul>
-        <li><strong>Logging a sighting:</strong> the App reads your approximate position. It is saved with the sighting only if you save it. On Android, the App also turns that position into a town or area name using your phone's built-in geocoder (the Android system service, which on most phones is provided by Google). This sends your coordinates to that service. We do not control it. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. On the web version, the coordinates are shown as numbers and no lookup service is used.</li>
-        <li><strong>Map:</strong> when you tap the location button, your position is used on your device to move the map. It is not sent to us.</li>
-    </ul>
-    <p>You can withdraw your permission at any time in your phone's settings.</p>
+    <p>The App asks for location access only when you add your location to a sighting or centre the map on yourself. The position is saved only if you save the sighting. To turn it into a place name the App passes the coordinates to your phone's geocoding service, which on most Android phones is provided by Google (<a href="https://policies.google.com/privacy">Google Privacy Policy</a>). You can refuse or withdraw permission in your phone's settings.</p>
 
-    <h2>AI Flower Identification</h2>
-    <p>The App has a feature that can suggest which flower is in a photo. When you use it:</p>
-    <ul>
-        <li>the photo you choose is sent from your phone to our server at <code>api.victain.org</code>, along with a list of UK wildflower names from the App and a short instruction;</li>
-        <li>our server passes this to <strong>Anthropic</strong>, which runs the Claude AI model and sends a suggested answer back; and</li>
-        <li>Anthropic does not use data sent through its API to train its models.</li>
-    </ul>
-    <p>The photo is not saved to your sightings unless you then choose to save a sighting. We do not send your name or email address with the photo. The request still includes your device's IP address, as any web request does. Anthropic's handling of this data is covered by the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>. This feature may be switched off or unavailable at times. Do not use it with photos of people.</p>
+    <h2>Where Your Data Is Held and Who Else Is Involved</h2>
+    <p>Accounts, records and photos are held on a Supabase server that we run ourselves at <code>supabase.victain.org</code>. The server keeps ordinary access logs, including IP addresses, to run and protect the service. We keep backup copies, including an off-site copy with Cloudflare, so deleted data can remain in backups for a time.</p>
 
-    <h2>Maps and Images from Other Services</h2>
+    <h2>Other Services</h2>
     <ul>
-        <li><strong>OpenStreetMap:</strong> the map loads small picture tiles from <code>tile.openstreetmap.org</code>. Each request tells OpenStreetMap your IP address and which part of the map you are viewing. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a>.</li>
-        <li><strong>Pictures:</strong> the App's flower pictures are built into the App. Pictures that are loaded from the internet, such as your own saved photos, are fetched from our server and may be kept in a cache on your phone to load faster. Clearing the App's storage removes the cache.</li>
-        <li><strong>Fonts:</strong> the App uses the Google Fonts library for its text styles. This library may download font files from Google when the App runs. If it does, Google receives your IP address and standard request details. See the <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts privacy FAQ</a>.</li>
-    </ul>
-    <p>Like any web request, each of these includes your device's IP address.</p>
-
-    <h2>Who Can See Your Data</h2>
-    <ul>
-        <li>Other users of the App cannot see your sightings, notes, location or account details. There is no public feed, leaderboard or shared map of sightings.</li>
-        <li>We can access the server where your data is stored, as its administrator. We only do so to run and secure the service, or if you ask us for help.</li>
-        <li>The services named in this policy (Google's geocoder on Android, Anthropic, OpenStreetMap and Google Fonts) receive the information described above.</li>
-        <li>We do not sell your data and we do not share it for advertising.</li>
+        <li><strong>OpenStreetMap</strong>: map tiles come from <code>tile.openstreetmap.org</code>, which sees your IP address and the area viewed. See the <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap Foundation Privacy Policy</a>.</li>
+        <li><strong>Google Fonts</strong>: the App may download its fonts from Google, which sees your IP address. See the <a href="https://developers.google.com/fonts/faq/privacy">Google Fonts privacy FAQ</a>.</li>
+        <li><strong>Google Play</strong>: update checks.</li>
     </ul>
 
-    <h2>Adverts, Purchases and Analytics</h2>
-    <p>The App has no adverts, no in-app purchases and no analytics or tracking tools.</p>
+    <h2>Stored on Your Phone</h2>
+    <p>Your sign-in session and cached pictures are stored on your phone, and may be included in your own Android/Google backup if you have that turned on.</p>
 
-    <h2>App Updates</h2>
-    <p>On Android, the App uses Google Play's in-app update feature to tell you when a new version is available. This check is handled by Google Play on your device.</p>
+    <h2>No Adverts or Analytics</h2>
+    <p>The App has no adverts, purchases or analytics. It does not currently offer AI identification, and no photo is sent to an AI service.</p>
 
-    <h2>Permissions (Android)</h2>
+    <h2>Permissions</h2>
     <ul>
-        <li><code>INTERNET</code>: to sign in, sync sightings and photos, load the map and use AI identification.</li>
-        <li><code>ACCESS_COARSE_LOCATION</code> and <code>ACCESS_FINE_LOCATION</code>: to add your location to a sighting and to centre the map on you. Asked only when you use those features.</li>
-        <li>Camera and gallery: you pick photos through Android's own camera and photo picker. The App does not need to see all your photos.</li>
+        <li><code>INTERNET</code>: sign-in, sightings, photos, map and fonts.</li>
+        <li><code>ACCESS_COARSE_LOCATION</code> and <code>ACCESS_FINE_LOCATION</code>: sighting location and centring the map.</li>
     </ul>
 
-    <h2>Our Legal Bases</h2>
-    <p>Under UK GDPR we rely on:</p>
-    <ul>
-        <li><strong>Contract</strong>, to provide your account, store your sightings and photos and run the features you ask for;</li>
-        <li><strong>Consent</strong>, for using your device's location and for sending a photo for AI identification. You give this when you allow the location permission or tap the feature, and you can withdraw it at any time; and</li>
-        <li><strong>Legitimate interests</strong>, to keep the service secure and prevent misuse.</li>
-    </ul>
+    <h2>Legal Bases</h2>
+    <p>Contract, to provide your account and sightings; consent, for location; legitimate interests, to keep the service secure.</p>
 
     <h2>Data Retention and Deletion</h2>
-    <p>We keep your account, sightings and photos until you delete them or ask us to delete your account. You can delete an individual sighting in the App.</p>
-    <p>To delete your <strong>whole account and all of your data</strong>, email <a href="mailto:info@victain.org">info@victain.org</a> from the email address you signed up with and ask us to delete your account and data. We will do this and confirm it. You can send this request even if you no longer have the App installed.</p>
-    <p>Uninstalling the App does not delete your account or the data on our server. Cached images on your phone are removed when you uninstall the App or clear its storage.</p>
+    <p>We keep your account, sightings and photos until you delete them or ask us to delete your account. You can delete a sighting in the App, which also removes its photo (the App tells you if the photo could not be removed). To delete your whole account and its data, email <a href="mailto:info@victain.org">info@victain.org</a> from the address on the account. Uninstalling does not delete data on our server.</p>
 
     <h2>Your Rights</h2>
-    <p>Under UK data protection law you have the right to access your personal data, to have it corrected or deleted, to restrict or object to how we use it, to receive a copy in a portable form, and to withdraw consent. To use any of these rights, contact us using the details below. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+    <p>Under UK data protection law you have the right to access, correct and delete your personal data, to restrict or object to how we use it, to receive a copy, and to withdraw consent. Contact us to use these rights. You also have the right to complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
 
     <h2>Children's Privacy</h2>
-    <p>Bloom is not directed at children under 13, and we do not knowingly collect data from them. If you think a child has given us personal data, contact us and we will delete it.</p>
+    <p>Wildflowers is not directed at children under 13, and we do not knowingly collect data from them. Contact us if you think a child has given us personal data.</p>
 
     <h2>Changes to This Policy</h2>
-    <p>If this policy changes, the updated version will be published at this URL with a new date.</p>
+    <p>If this policy changes, the updated version will be published at this address with a new date.</p>
 
     <h2>Contact</h2>
     <p>If you have any questions about this privacy policy, please contact Victain LTD at <a href="mailto:info@victain.org">info@victain.org</a> or visit <a href="https://www.victain.org">victain.org</a>.</p>
